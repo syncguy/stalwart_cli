@@ -2536,7 +2536,7 @@ dependencies = [
 
 [[package]]
 name = "stalwart-cli"
-version = "2.0.1"
+version = "2.0.2"
 dependencies = [
  "ahash",
  "anyhow",
@@ -2553,6 +2553,7 @@ dependencies = [
  "is-terminal",
  "log",
  "malevich",
+ "memchr",
  "percent-encoding",
  "qrcode",
  "ratatui",

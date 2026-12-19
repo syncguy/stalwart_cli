@@ -1,5 +1,5 @@
 /*
- * SPDX-FileCopyrightText: 2020 Stalwart Labs LLC <hello@stalw.art>
+ * SPDX-FileCopyrightText: 2020 Stalwart Labs <hello@stalw.art>
  *
  * SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-SEL
  */
@@ -107,6 +107,7 @@ pub enum Context {
     LoginInput,
     LoginBasic,
     LoginDevice,
+    LoginBrowser,
     Dashboard,
     DashboardExpanded,
     DashboardRange,
@@ -152,6 +153,7 @@ impl Context {
             Context::LoginInput => "Sign in (typing)",
             Context::LoginBasic => "Sign in with a password",
             Context::LoginDevice => "Device sign-in",
+            Context::LoginBrowser => "Browser sign-in",
             Context::Dashboard => "Dashboard",
             Context::DashboardExpanded => "Dashboard panel",
             Context::DashboardRange => "Dashboard range",
@@ -219,6 +221,7 @@ impl Context {
             Context::LoginInput => login::INPUT_HINTS,
             Context::LoginBasic => login::BASIC_HINTS,
             Context::LoginDevice => login::DEVICE_HINTS,
+            Context::LoginBrowser => login::BROWSER_HINTS,
             Context::Sidebar => sidebar::HINTS,
             Context::Palette => palette::HINTS,
             Context::Log => log_view::HINTS,

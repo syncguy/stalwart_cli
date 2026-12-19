@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. This project adheres to [Semantic Versioning](http://semver.org/).
 
+## [2.0.2] - 2026-12-18
+
+### Changed
+- OAuth sign-in with the CLI's own client opens the server's sign-in page in the browser (authorization code with PKCE on a local loopback address) instead of showing a device code; pasting the address the browser shows also completes it when the browser runs on another machine. `--client-id` and external identity providers keep the device code.
+
+### Fixed
+- HTTP errors include the server's problem type and detail, or an excerpt of the response body.
+
 ## [2.0.1] - 2026-11-29
 
 ### Changed

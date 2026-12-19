@@ -1,5 +1,5 @@
 /*
- * SPDX-FileCopyrightText: 2020 Stalwart Labs LLC <hello@stalw.art>
+ * SPDX-FileCopyrightText: 2020 Stalwart Labs <hello@stalw.art>
  *
  * SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-SEL
  */
@@ -72,7 +72,7 @@ fn retryable(error: &Error) -> bool {
         Error::Network(_) | Error::Io(_) | Error::RateLimited | Error::UnexpectedResponse(_) => {
             true
         }
-        Error::HttpStatus(status) => *status >= 500 || *status == 408,
+        Error::HttpStatus(status, _) => *status >= 500 || *status == 408,
         _ => false,
     }
 }
